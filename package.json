@@ -19,5 +19,14 @@
   "dependencies": {
     "body-parser": "^2.2.2",
     "express": "^5.2.1"
-  }
+  },
+  "devDependencies": {},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Khushi2065/VeggiFresh.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Khushi2065/VeggiFresh/issues"
+  },
+  "homepage": "https://github.com/Khushi2065/VeggiFresh#readme"
 }

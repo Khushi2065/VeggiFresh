@@ -61,5 +61,5 @@ app.listen(PORT, () => {
 
 
 
-// build chatbot applications for banking using AI servies and watson assistance 
+// build chatbot applications for banking using AI servies and watson assistance services and integrate it with node js application i want to do this practical in exam so guide me properly step by step to complete this practical in exam
 //build and run the application on aws cloud using github as repository and configure cloud service to take the code from provided repository link:veggiFresh would like to provide a new web interface to register customers.The details are to be considered like customer_name,address,mobile no,email_id.Develop cloud native interface for this application using direct deploy in elastis beanstalk and git repository.(take language & runtime platforms as per convenience) i want to do this practical in exam so guide me properly step by step to complete this practical in exam
