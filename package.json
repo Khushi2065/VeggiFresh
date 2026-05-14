@@ -1,0 +1,23 @@
+{
+  "name": "veggifresh",
+  "version": "1.0.0",
+  "description": "VeggiFresh customer registration cloud native application",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "node app.js"
+  },
+  "keywords": [
+    "nodejs",
+    "express",
+    "aws",
+    "elastic-beanstalk",
+    "veggifresh"
+  ],
+  "author": "Your Name",
+  "license": "ISC",
+  "dependencies": {
+    "body-parser": "^2.2.2",
+    "express": "^5.2.1"
+  }
+}

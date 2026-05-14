@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>VeggiFresh Customer Registration</title>
+
+    <style>
+
+        body{
+            font-family: Arial;
+            background:#f2f2f2;
+            padding:40px;
+        }
+
+        .container{
+            width:400px;
+            background:white;
+            padding:20px;
+            margin:auto;
+            border-radius:10px;
+        }
+
+        input, textarea{
+            width:100%;
+            padding:10px;
+            margin-top:10px;
+        }
+
+        button{
+            margin-top:15px;
+            padding:10px;
+            width:100%;
+            background:green;
+            color:white;
+            border:none;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h2>VeggiFresh Customer Registration</h2>
+
+<form action="/register" method="POST">
+
+<input type="text" name="customer_name" placeholder="Customer Name" required>
+
+<textarea name="address" placeholder="Address" required></textarea>
+
+<input type="text" name="mobile_no" placeholder="Mobile Number" required>
+
+<input type="email" name="email_id" placeholder="Email ID" required>
+
+<button type="submit">Register</button>
+
+</form>
+
+</div>
+
+</body>
+</html>
